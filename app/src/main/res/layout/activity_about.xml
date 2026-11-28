@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F5F7"
+    android:orientation="vertical">
+
+    <!-- Application Title Bar -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="#164E63"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:text="WattBill MY"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Page heading -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="About"
+                android:textColor="#164E63"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="24dp"
+                android:text="Application and developer information"
+                android:textColor="#64748B"
+                android:textSize="16sp" />
+
+            <!-- Application information -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="WattBill MY"
+                android:textColor="#164E63"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:gravity="center"
+                android:text="Electricity Bill Calculator\nVersion 1.0"
+                android:textColor="#64748B"
+                android:textSize="15sp" />
+
+            <!-- Developer information card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Developer Information"
+                    android:textColor="#164E63"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <!-- Student picture -->
+                <ImageView
+                    android:id="@+id/imageStudent"
+                    android:layout_width="140dp"
+                    android:layout_height="170dp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:contentDescription="Student photograph"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/student_photo" />
+
+                <!-- Full name -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Full Name"
+                    android:textColor="#64748B"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="18dp"
+                    android:text="Wan Muhammad Syahmi Firdaus Bin Wan Mohd Zahidi"
+                    android:textColor="#164E63"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <!-- Student ID -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Student ID"
+                    android:textColor="#64748B"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="18dp"
+                    android:text="2025236944"
+                    android:textColor="#164E63"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <!-- Course code -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Course Code"
+                    android:textColor="#64748B"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="18dp"
+                    android:text="ICT602"
+                    android:textColor="#164E63"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <!-- Course name -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Course Name"
+                    android:textColor="#64748B"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="MOBILE TECHNOLOGY AND DEVELOPMENT"
+                    android:textColor="#164E63"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <!-- User instructions card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:text="How to Use"
+                    android:textColor="#164E63"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingExtra="4dp"
+                    android:text="1. Select your billing month from the dropdown menu.\n\n2. Enter your electricity usage between 1 and 1000 kWh.\n\n3. Adjust the rebate slider between 0% and 5%.\n\n4. Tap Calculate Bill to calculate the electricity charges.\n\n5. Review the total charges and final cost after rebate.\n\n6. Tap Save Record to store the bill in the local database.\n\n7. Tap Bill History to view saved electricity bills arranged by month.\n\n8. Select a saved record to view its detailed information.\n\n9. Tap Edit Record to modify the information and update the bill.\n\n10. Tap Delete Record and confirm the deletion to remove an unwanted bill."
+                    android:textColor="#475569"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
+            <!-- Application website card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Application Website"
+                    android:textColor="#164E63"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Visit the GitHub repository to view the application source code."
+                    android:textColor="#64748B"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/textGithubLink"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:autoLink="web"
+                    android:linksClickable="true"
+                    android:text="https://github.com/syahmi63/WattBillMY"
+                    android:textColor="#0D9488"
+                    android:textColorLink="#0D9488"
+                    android:textSize="15sp" />
+
+            </LinearLayout>
+
+            <!-- Copyright card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="#FFFFFF"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Copyright"
+                    android:textColor="#164E63"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="© 2026 Wan Muhammad Syahmi Firdaus Bin Wan Mohd Zahidi.\nAll rights reserved.\n\nDeveloped for ICT602 Mobile Technology and Development."
+                    android:textColor="#64748B"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+            <!-- Back button -->
+            <Button
+                android:id="@+id/btnBackAbout"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="24dp"
+                android:backgroundTint="#164E63"
+                android:text="Back to Calculator"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

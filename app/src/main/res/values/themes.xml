@@ -1,0 +1,29 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.WattBillMY"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <item name="colorPrimary">#164E63</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSecondary">#0D9488</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <item name="android:windowBackground">#F0F5F7</item>
+        <item name="android:colorBackground">#F0F5F7</item>
+
+        <item name="android:textColorPrimary">#164E63</item>
+        <item name="android:textColorSecondary">#64748B</item>
+
+        <item name="android:statusBarColor">#F0F5F7</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <item name="android:forceDarkAllowed"
+            tools:targetApi="29">false</item>
+
+    </style>
+
+    <style name="Theme.WattBillMY"
+        parent="Base.Theme.WattBillMY" />
+
+</resources>
