@@ -98,3 +98,16 @@ Completed and tested on a physical Android device.
 ## Disclaimer
 
 This application was developed for academic purposes. Electricity bill calculations are estimates based on the implemented tariff structure and may differ from actual electricity provider charges.
+
+## Download Application
+
+Download the latest official release of WattBill MY:
+
+[Download WattBill MY v1.0.0 APK](https://github.com/syahmi63/WattBillMY/releases/download/v1.0.0/WattBillMY.apk)
+
+### Installation Instructions
+
+1. Download the APK file.
+2. Open the APK on your Android device.
+3. Allow installation from the selected source if required.
+4. Install and launch WattBill MY.
